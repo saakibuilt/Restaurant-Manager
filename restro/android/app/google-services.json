@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "25799974035",
+    "firebase_url": "https://restaurant-local-app-default-rtdb.firebaseio.com",
+    "project_id": "restaurant-local-app",
+    "storage_bucket": "restaurant-local-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25799974035:android:02eda6427caa4fefe90166",
+        "android_client_info": {
+          "package_name": "com.example.restro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "25799974035-tpqckbmd1t1jd2fdl4jbqt8vs3nq4f5q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1WZETHmgWqn7CmmX0hKX5CfrYlVFPd94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "25799974035-tpqckbmd1t1jd2fdl4jbqt8vs3nq4f5q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
